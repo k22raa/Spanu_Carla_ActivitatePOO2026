@@ -397,7 +397,6 @@
 //	}
 //	Prajitura getPrajitura() {
 //		return this->prajitura;
-// 
 //	}
 //	void setNume(string nume) {
 //		this->nume = nume;

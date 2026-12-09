@@ -629,6 +629,7 @@
 //	{
 //		f.write((char*)&this->istoricBaterie[i],sizeof(int));
 //	}
+// 
 //}
 //void citesteBinar(fstream& f)
 //{
