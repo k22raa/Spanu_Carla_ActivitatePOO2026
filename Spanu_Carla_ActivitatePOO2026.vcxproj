@@ -139,6 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="inplus10.cpp" />
     <ClCompile Include="inPlusCurs06.cpp" />
     <ClCompile Include="inPlusPtTest.cpp" />
     <ClCompile Include="inPlusSeminar05.cpp" />
@@ -147,9 +148,12 @@
     <ClCompile Include="seminar03.cpp" />
     <ClCompile Include="seminar04.cpp" />
     <ClCompile Include="seminar05.cpp" />
+    <ClCompile Include="seminar10.cpp" />
+    <ClCompile Include="seminar11.cpp" />
     <ClCompile Include="seminar4inplus.cpp" />
     <ClCompile Include="seminar6.cpp" />
     <ClCompile Include="seminar8.cpp" />
+    <ClCompile Include="seminar9.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
