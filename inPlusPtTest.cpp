@@ -1309,97 +1309,97 @@
 //
 //
 //};
-class ContBancar
-{
-	private:
-	static int numarConturi;
-	const int idCont;
-	string titularCont;
-	double* istoricTranzactii;
-	int nrTranzactii;
-	public:
-	ContBancar() :idCont(numarConturi)
-	{
-		this->titularCont="Alex";
-		this->nrTranzactii=2;
-		this->istoricTranzactii=new double[this->nrTranzactii];
-		this->istoricTranzactii[0]=100;
-		this->istoricTranzactii[1]=12;
-	}
-	ContBancar(const string titularCont, int nrTranzactii,const double* istoricTranzactii,static int numarConturi) :idCont(numarConturi)
-	{
-		this->titularCont = titularCont;
-		this->nrTranzactii = nrTranzactii;
-		this->istoricTranzactii = new double[nrTranzactii];
-		if (nrTranzactii > 0)
-		{
-			for (int i = 0;i < nrTranzactii;i++)
-			{
-				this->istoricTranzactii[i]=istoricTranzactii[i];
-			}
-		}
-
-	}
-	ContBancar(const ContBancar& b):idCont(b.numarConturi)
-	{ 
-		this->titularCont = b.titularCont;
-		this->nrTranzactii = b.nrTranzactii;
-		this->istoricTranzactii = new double[b.nrTranzactii];
-		if (b.nrTranzactii > 0 && b.istoricTranzactii!=nullptr)
-		{
-			for (int i = 0;i < b.nrTranzactii;i++)
-			{
-				this->istoricTranzactii[i] = b.istoricTranzactii[i];
-			}
-		}
-
-	}
-	ContBancar& operator=(const ContBancar& b)
-	{
-		if (this != &b)
-		{
-
-			this->titularCont = b.titularCont;
-			this->nrTranzactii = b.nrTranzactii;
-			if(this->istoricTranzactii!=nullptr){delete[] this->istoricTranzactii; }
-			this->istoricTranzactii = new double[b.nrTranzactii];
-			if (b.nrTranzactii > 0 && b.istoricTranzactii != nullptr)
-			{
-				for (int i = 0;i < b.nrTranzactii;i++)
-				{
-					this->istoricTranzactii[i] = b.istoricTranzactii[i];
-				}
-			}
-
-	}
-	return *this;
-
-	}
-	friend ostream& operator<<(ostream& out, const ContBancar& b)
-	{
-		out<<"titular cont"<<b.titularCont<<endl;
-		out<<"nr tranzactii: "<<b.nrTranzactii<<endl;
-		out<<"istoric tranzactii: ";
-		for (int i = 0;i < b.nrTranzactii;i++)
-		{
-			out<<b.istoricTranzactii[i]<<", ";
-		}
-		return out;
-	}
-	int operator[](int index) 
-	{	if(index>0 && index < this->nrTranzactii){return this->istoricTranzactii[index]; }
-		else return 0;
-
-	}
-	explicit operator double()
-	{ double s=0;
-		if (this->nrTranzactii > 0)
-		{
-			for(int i=0;i<this->nrTranzactii;i++){s+=this->istoricTranzactii[i]; }
-			return s;
-		}
-		else return 0;
-	}
-
-	
-};
+//class ContBancar
+//{
+//	private:
+//	static int numarConturi;
+//	const int idCont;
+//	string titularCont;
+//	double* istoricTranzactii;
+//	int nrTranzactii;
+//	public:
+//	ContBancar() :idCont(numarConturi)
+//	{
+//		this->titularCont="Alex";
+//		this->nrTranzactii=2;
+//		this->istoricTranzactii=new double[this->nrTranzactii];
+//		this->istoricTranzactii[0]=100;
+//		this->istoricTranzactii[1]=12;
+//	}
+//	ContBancar(const string titularCont, int nrTranzactii,const double* istoricTranzactii,static int numarConturi) :idCont(numarConturi)
+//	{
+//		this->titularCont = titularCont;
+//		this->nrTranzactii = nrTranzactii;
+//		this->istoricTranzactii = new double[nrTranzactii];
+//		if (nrTranzactii > 0)
+//		{
+//			for (int i = 0;i < nrTranzactii;i++)
+//			{
+//				this->istoricTranzactii[i]=istoricTranzactii[i];
+//			}
+//		}
+//
+//	}
+//	ContBancar(const ContBancar& b):idCont(b.numarConturi)
+//	{ 
+//		this->titularCont = b.titularCont;
+//		this->nrTranzactii = b.nrTranzactii;
+//		this->istoricTranzactii = new double[b.nrTranzactii];
+//		if (b.nrTranzactii > 0 && b.istoricTranzactii!=nullptr)
+//		{
+//			for (int i = 0;i < b.nrTranzactii;i++)
+//			{
+//				this->istoricTranzactii[i] = b.istoricTranzactii[i];
+//			}
+//		}
+//
+//	}
+//	ContBancar& operator=(const ContBancar& b)
+//	{
+//		if (this != &b)
+//		{
+//
+//			this->titularCont = b.titularCont;
+//			this->nrTranzactii = b.nrTranzactii;
+//			if(this->istoricTranzactii!=nullptr){delete[] this->istoricTranzactii; }
+//			this->istoricTranzactii = new double[b.nrTranzactii];
+//			if (b.nrTranzactii > 0 && b.istoricTranzactii != nullptr)
+//			{
+//				for (int i = 0;i < b.nrTranzactii;i++)
+//				{
+//					this->istoricTranzactii[i] = b.istoricTranzactii[i];
+//				}
+//			}
+//
+//	}
+//	return *this;
+//
+//	}
+//	friend ostream& operator<<(ostream& out, const ContBancar& b)
+//	{
+//		out<<"titular cont"<<b.titularCont<<endl;
+//		out<<"nr tranzactii: "<<b.nrTranzactii<<endl;
+//		out<<"istoric tranzactii: ";
+//		for (int i = 0;i < b.nrTranzactii;i++)
+//		{
+//			out<<b.istoricTranzactii[i]<<", ";
+//		}
+//		return out;
+//	}
+//	int operator[](int index) 
+//	{	if(index>0 && index < this->nrTranzactii){return this->istoricTranzactii[index]; }
+//		else return 0;
+//
+//	}
+//	explicit operator double()
+//	{ double s=0;
+//		if (this->nrTranzactii > 0)
+//		{
+//			for(int i=0;i<this->nrTranzactii;i++){s+=this->istoricTranzactii[i]; }
+//			return s;
+//		}
+//		else return 0;
+//	}
+//
+//	
+//};

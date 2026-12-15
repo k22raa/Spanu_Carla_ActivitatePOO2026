@@ -139,6 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="inPlusTestEx.cpp" />
     <ClCompile Include="inplus10.cpp" />
     <ClCompile Include="inPlusCurs06.cpp" />
     <ClCompile Include="inPlusPtTest.cpp" />

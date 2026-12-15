@@ -1,0 +1,7 @@
+BCO
+300
+2
+modul1
+modul2
+Zoom
+1
