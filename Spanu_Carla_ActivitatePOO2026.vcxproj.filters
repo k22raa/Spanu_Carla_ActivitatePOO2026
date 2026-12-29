@@ -66,5 +66,8 @@
     <ClCompile Include="inPlusTestEx.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="exPlus.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
